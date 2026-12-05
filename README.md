@@ -12,7 +12,7 @@ Also included is my own built 3-panel SOC dashboard detailing Failed Windows Log
 - **SIEM / XDR Server:** Ubuntu Server VM running Wazuh (Manager, Indexer, and Dashboard)
 - **Monitored Endpoints:** Windows and Linux virtual machines enrolled with Wazuh agents and Sysmon/host telemetry
   
-![Lab Architecture](lab-architecture.png)
+![Lab Architecture](images/architecture/lab-architecture.png)
 *Ref 1: Network Diagram*
 
 ## 📊 Wazuh Endpoints & Dashboard 
@@ -21,7 +21,7 @@ Also included is my own built 3-panel SOC dashboard detailing Failed Windows Log
   - ZAKI-Windows - Agent 001
   - ZAKI-Linux - Agent 002
 
-![Wazuh Endpoints](wazuh-endpoints.png)
+![Wazuh Endpoints](images/wazuh/wazuh-endpoints.png)
 *Ref 2: Endpoints*
 
  My centralized SOC dashboard containing:
@@ -29,7 +29,7 @@ Also included is my own built 3-panel SOC dashboard detailing Failed Windows Log
   - Windows Account Changes Over Time – Line visualization
   - Linux Failed SSH Authentication Activity – Data table
 
-![Wazuh Dashboard](wazuh-dashboard.png)
+![Wazuh Dashboard](images/wazuh/wazuh-dashboard.png)
 *Ref 3: Dashboard*
 
 ## 🔎 Generating & Reading Telemetry
@@ -41,13 +41,13 @@ Also included is my own built 3-panel SOC dashboard detailing Failed Windows Log
   - Event ID 4726 – User account deleted
 - Verified the corresponding telemetry in the Wazuh Dashboard and correlated the Windows Event IDs with their security significance.
 
-![Event ID 4720](eventID-4720.png)
+![Event ID 4720](images/windows-events/eventID-4720.png)
 *Ref 4: Event ID 4720*
 
-![Event ID 4732](eventID-4732.png)
+![Event ID 4732](images/windows-events/eventID-4732.png)
 *Ref 5: Event ID 4732*
 
-![Event ID 4726](eventID-4726.png)
+![Event ID 4726](images/windows-events/eventID-4726.png)
 *Ref 6: Event ID 4726*
 
 
@@ -65,16 +65,16 @@ Also included is my own built 3-panel SOC dashboard detailing Failed Windows Log
   - zaki AND session
 - Verified the corresponding authentication and session activity in Wazuh.
 
-![SSH Fakeuser](ssh-fakeuser.png)
+![SSH Fakeuser](images/ssh-monitoring/ssh-fakeuser.png)
 *Ref 7: fakeuser*
 
-![SSH Accepted](ssh-accepted.png)
+![SSH Accepted](images/ssh-monitoring/ssh-accepted.png)
 *Ref 8: zaki AND accepted*
 
-![SSH ip a](ssh-ip-a.png)
+![SSH ip a](images/ssh-monitoring/ssh-ip-a.png)
 *Ref 9: zaki AND "ip-a"*
 
-![SSH Session](ssh-session.png)
+![SSH Session](images/ssh-monitoring/ssh-session.png)
 *Ref 10: zaki AND session*
 
 ## 🎓 Skills Learned
